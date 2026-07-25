@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eligo - Gateway to Government Schemes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="landing.css">
+</head>
+
+<body>
+  <!-- BACKGROUND PATHS -->
+  <div id="background-paths-container"
+    style="position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; background-color: var(--dark-bg);">
+    <svg id="floating-paths-1" style="position: absolute; inset: 0; width: 100%; height: 100%; color: var(--cyan);"
+      viewBox="0 0 696 316" fill="none">
+      <title>Background Paths</title>
+    </svg>
+    <svg id="floating-paths-2" style="position: absolute; inset: 0; width: 100%; height: 100%; color: var(--indigo);"
+      viewBox="0 0 696 316" fill="none">
+    </svg>
+  </div>
+
+  <!-- NAVBAR -->
+  <header class="navbar glass-panel">
+    <div class="logo">
+      <span class="logo-icon" style="display: flex; align-items: center;">
+        <svg width="1.2em" height="1.2em" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="logo-grad-landing" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00E5FF" />
+              <stop offset="100%" stop-color="#7B61FF" />
+            </linearGradient>
+          </defs>
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="url(#logo-grad-landing)"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </span>
+      <span class="logo-text">Eligo</span>
+    </div>
+    <div class="nav-links">
+      <a href="index.html">Check Eligibility</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <main class="hero">
+    <div class="container">
+      <div class="hero-content glass-card">
+        <div class="badge">Government Initiative</div>
+        <h1 class="hero-title">Empowering Citizens with <br /><span class="text-gradient"
+            id="rotate-text">Opportunities</span></h1>
+        <p class="hero-subtitle">
+          Eligo is the central eligibility portal that matches you with government schemes you deserve. Answer a few
+          questions and claim your entitlements.
+        </p>
+
+        <div class="cta-group">
+          <a href="index.html" class="btn-primary">
+            <span>Discover Your Schemes</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="index.html" class="btn-secondary">Check Eligibility Now</a>
+        </div>
+
+        <div class="stats">
+          <div class="stat-item">
+            <span class="stat-value">50+</span>
+            <span class="stat-label">Government Schemes</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">1M+</span>
+            <span class="stat-label">Citizens Benefited</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">100%</span>
+            <span class="stat-label">Free & Secure</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+<script src="cursor.js"></script>
+<script src="text-rotate.js"></script>
+<script src="background.js"></script>
+<script>
+  document.querySelectorAll('a[href]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      const target = this.getAttribute('href');
+      if (target.startsWith('#')) return; // Ignore anchor links
+      e.preventDefault();
+      document.body.classList.add('fade-out');
+      setTimeout(() => {
+        window.location.href = target;
+      }, 400);
+    });
+  });
+</script>
+
+</html>

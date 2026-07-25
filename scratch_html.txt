@@ -1,0 +1,40 @@
+            <option value="" id="pState">Select state</option>
+            <!-- States -->
+            <option value="ap" id="oStAP">Andhra Pradesh</option>
+            <option value="ar" id="oStAR">Arunachal Pradesh</option>
+            <option value="as" id="oStAS">Assam</option>
+            <option value="br" id="oStBR">Bihar</option>
+            <option value="cg" id="oStCG">Chhattisgarh</option>
+            <option value="ga" id="oStGA">Goa</option>
+            <option value="gj" id="oStGJ">Gujarat</option>
+            <option value="hr" id="oStHR">Haryana</option>
+            <option value="hp" id="oStHP">Himachal Pradesh</option>
+            <option value="jh" id="oStJH">Jharkhand</option>
+            <option value="ka" id="oStKA">Karnataka</option>
+            <option value="kl" id="oStKL">Kerala</option>
+            <option value="mp" id="oStMP">Madhya Pradesh</option>
+            <option value="mh" id="oStMH">Maharashtra</option>
+            <option value="mn" id="oStMN">Manipur</option>
+            <option value="ml" id="oStML">Meghalaya</option>
+            <option value="mz" id="oStMZ">Mizoram</option>
+            <option value="nl" id="oStNL">Nagaland</option>
+            <option value="or" id="oStOR">Odisha</option>
+            <option value="pb" id="oStPB">Punjab</option>
+            <option value="rj" id="oStRJ">Rajasthan</option>
+            <option value="sk" id="oStSK">Sikkim</option>
+            <option value="tn" id="oStTN">Tamil Nadu</option>
+            <option value="tg" id="oStTG">Telangana</option>
+            <option value="tr" id="oStTR">Tripura</option>
+            <option value="up" id="oStUP">Uttar Pradesh</option>
+            <option value="ut" id="oStUT">Uttarakhand</option>
+            <option value="wb" id="oStWB">West Bengal</option>
+
+            <!-- Union Territories -->
+            <option value="an" id="oStAN">Andaman & Nicobar Islands</option>
+            <option value="ch" id="oStCH">Chandigarh</option>
+            <option value="dn" id="oStDN">Dadra & Nagar Haveli and Daman & Diu</option>
+            <option value="dl" id="oStDL">Delhi</option>
+            <option value="jk" id="oStJK">Jammu & Kashmir</option>
+            <option value="la" id="oStLA">Ladakh</option>
+            <option value="ld" id="oStLD">Lakshadweep</option>
+            <option value="py" id="oStPY">Puducherry</option>

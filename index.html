@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scheme Eligibility Checker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600&family=Noto+Sans+Devanagari:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- BACKGROUND ANIMATIONS -->
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+  <div class="bg-mesh"></div>
+  <header>
+    <div class="header-inner">
+      <a href="landing.html" class="logo" style="text-decoration: none; color: inherit;">
+        <div class="logo-emblem" style="display: flex; align-items: center;">
+          <svg width="1.2em" height="1.2em" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="logo-grad-index" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#00E5FF" />
+                <stop offset="100%" stop-color="#7B61FF" />
+              </linearGradient>
+            </defs>
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="url(#logo-grad-index)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <div class="logo-title">Eligo</div>
+          <div class="logo-sub">Government of India · Eligibility Portal</div>
+        </div>
+      </a>
+      <button class="lang-toggle" onclick="toggleLang()" id="langBtn">हिंदी</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-tag" id="heroTag">Find Your Entitlements</div>
+      <h1 id="heroTitle">Which government schemes<br>are <span class="accent">you eligible for?</span></h1>
+      <p class="hero-sub" id="heroSub">Answer 10 simple questions. We'll match you with central government schemes you
+        may be missing out on.</p>
+    </section>
+
+    <div class="card form-card">
+      <div class="form-grid">
+
+        <div class="field">
+          <label class="field-label" id="lAge">Age</label>
+          <input type="number" id="age" class="field-input" placeholder="e.g. 28" min="1" max="100">
+        </div>
+
+        <div class="field">
+          <label class="field-label" id="lIncome">Annual Family Income (₹)</label>
+          <input type="number" id="income" class="field-input" placeholder="e.g. 150000" min="0">
+        </div>
+
+        <div class="field">
+          <label class="field-label" id="lGender">Gender</label>
+          <select id="gender" class="field-input">
+            <option value="" id="pGender">Select gender</option>
+            <option value="male" id="oMale">Male</option>
+            <option value="female" id="oFemale">Female</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="field-label" id="lCategory">Category</label>
+          <select id="category" class="field-input">
+            <option value="" id="pCategory">Select category</option>
+            <option value="general" id="oCat1">General</option>
+            <option value="obc" id="oCat2">OBC</option>
+            <option value="sc" id="oCat3">SC</option>
+            <option value="st" id="oCat4">ST</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="field-label" id="lState">State</label>
+          <select id="state" class="field-input">
+            <option value="" id="pState">Select state</option>
+
+            <!-- States -->
+            <option value="ap" id="oStAP">Andhra Pradesh</option>
+            <option value="ar" id="oStAR">Arunachal Pradesh</option>
+            <option value="as" id="oStAS">Assam</option>
+            <option value="br" id="oStBR">Bihar</option>
+            <option value="cg" id="oStCG">Chhattisgarh</option>
+            <option value="ga" id="oStGA">Goa</option>
+            <option value="gj" id="oStGJ">Gujarat</option>
+            <option value="hr" id="oStHR">Haryana</option>
+            <option value="hp" id="oStHP">Himachal Pradesh</option>
+            <option value="jh" id="oStJH">Jharkhand</option>
+            <option value="ka" id="oStKA">Karnataka</option>
+            <option value="kl" id="oStKL">Kerala</option>
+            <option value="mp" id="oStMP">Madhya Pradesh</option>
+            <option value="mh" id="oStMH">Maharashtra</option>
+            <option value="mn" id="oStMN">Manipur</option>
+            <option value="ml" id="oStML">Meghalaya</option>
+            <option value="mz" id="oStMZ">Mizoram</option>
+            <option value="nl" id="oStNL">Nagaland</option>
+            <option value="or" id="oStOR">Odisha</option>
+            <option value="pb" id="oStPB">Punjab</option>
+            <option value="rj" id="oStRJ">Rajasthan</option>
+            <option value="sk" id="oStSK">Sikkim</option>
+            <option value="tn" id="oStTN">Tamil Nadu</option>
+            <option value="tg" id="oStTG">Telangana</option>
+            <option value="tr" id="oStTR">Tripura</option>
+            <option value="up" id="oStUP">Uttar Pradesh</option>
+            <option value="ut" id="oStUT">Uttarakhand</option>
+            <option value="wb" id="oStWB">West Bengal</option>
+
+            <!-- Union Territories -->
+            <option value="an" id="oStAN">Andaman & Nicobar Islands</option>
+            <option value="ch" id="oStCH">Chandigarh</option>
+            <option value="dn" id="oStDN">Dadra & Nagar Haveli and Daman & Diu</option>
+            <option value="dl" id="oStDL">Delhi</option>
+            <option value="jk" id="oStJK">Jammu & Kashmir</option>
+            <option value="la" id="oStLA">Ladakh</option>
+            <option value="ld" id="oStLD">Lakshadweep</option>
+            <option value="py" id="oStPY">Puducherry</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="field-label" id="lOccupation">Occupation</label>
+          <select id="occupation" class="field-input">
+            <option value="" id="pOccupation">Select occupation</option>
+            <option value="farmer" id="oOcc1">Farmer</option>
+            <option value="student" id="oOcc2">Student</option>
+            <option value="daily_wage" id="oOcc3">Daily Wage Worker</option>
+            <option value="employed" id="oOcc4">Employed (Govt/Private)</option>
+            <option value="self_employed" id="oOcc5">Self Employed</option>
+            <option value="unemployed" id="oOcc6">Unemployed</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="field-label" id="lMarital">Marital Status</label>
+          <select id="marital" class="field-input">
+            <option value="" id="pMarital">Select status</option>
+            <option value="single" id="oMarital1">Single</option>
+            <option value="married" id="oMarital2">Married</option>
+            <option value="widowed" id="oMarital3">Widowed</option>
+            <option value="divorced" id="oMarital4">Divorced</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="field-label" id="lDisability">Differently Abled (Disability)</label>
+          <select id="disability" class="field-input">
+            <option value="" id="pDisability">Select option</option>
+            <option value="yes" id="oDisYes">Yes</option>
+            <option value="no" id="oDisNo">No</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="field-label" id="lBpl">BPL Card Holder</label>
+          <select id="bpl" class="field-input">
+            <option value="" id="pDisability">Select option</option>
+            <option value="yes" id="oBplYes">Yes</option>
+            <option value="no" id="oBplNo">No</option>
+          </select>
+        </div>
+
+      </div>
+
+      <div class="field" style="margin-top: 8px;">
+        <label class="field-label" id="lChildren">Do you have children under 10 years old?</label>
+        <div class="radio-group">
+          <label class="radio-label"><input type="radio" name="children" value="yes" id="rYes"> <span
+              id="rYesLabel">Yes</span></label>
+          <label class="radio-label"><input type="radio" name="children" value="no" id="rNo" checked> <span
+              id="rNoLabel">No</span></label>
+        </div>
+      </div>
+
+      <button class="check-btn" onclick="checkEligibility()" id="checkBtn">
+        <span id="btnText">Check My Eligibility</span>
+        <span class="btn-arrow">→</span>
+      </button>
+    </div>
+
+    <div id="results" class="results-section"></div>
+
+  </main>
+
+  <footer>
+    <p id="footerText">Data sourced from official Government of India portals. This tool is for informational purposes
+      only.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="dropdown.js"></script>
+  <script src="cursor.js"></script>
+  <script>
+    document.querySelectorAll('a[href]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const target = this.getAttribute('href');
+        if (target.startsWith('#')) return;
+        e.preventDefault();
+        document.body.classList.add('fade-out');
+        setTimeout(() => {
+          window.location.href = target;
+        }, 400);
+      });
+    });
+  </script>
+</body>
+
+</html>
